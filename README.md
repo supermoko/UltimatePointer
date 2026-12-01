@@ -5,6 +5,10 @@ Muestra el GCD, el lanzamiento, la salud y el poder alrededor del ratón, con es
 
 **Autor:** warrinton — Discord: @warrinton
 
+![Vista previa de UltimatePointer](docs/preview.png)
+
+*Vista previa generada con las texturas del addon. Los colores, texturas y anillos se configuran en el juego.*
+
 ## Instalación
 1. Descarga el zip de la versión que quieras.
 2. Copia la carpeta `UltimatePointer` en `World of Warcraft/Interface/AddOns/`.

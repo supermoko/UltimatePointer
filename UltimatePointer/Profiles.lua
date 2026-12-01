@@ -7,7 +7,7 @@
     - Perfiles preinstalados: uno por clase y función (tanque, sanador, DPS cuerpo a cuerpo,
       DPS a distancia) con una configuración recomendada. Son de solo lectura.
     - Exportar / importar en texto plano, una línea por ajuste:
-          !UltimatePointer 1.0.0.4
+          !UltimatePointer 1.0.0.5
           name = Mi perfil
           rings.inner = gcd
           pingOut.size = 300

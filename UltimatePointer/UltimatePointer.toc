@@ -3,7 +3,9 @@
 ## Notes: Custom reticle and rings around the mouse cursor (GCD, cast, health, power) for WoW 5.4.8.
 ## Notes-esES: Retícula y anillos alrededor del cursor (GCD, lanzamiento, salud, poder) para WoW 5.4.8.
 ## Author: warrinton
-## Version: 1.0.0.4
+## Version: 1.0.0.5
+## X-Credits: Inspired by Ultimate Mouse Cursor (Ultimate00). Not affiliated.
+## X-Website: Discord @warrinton
 ## SavedVariables: UltimatePointerDB
 
 Locales\esES.lua

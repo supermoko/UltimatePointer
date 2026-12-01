@@ -4,6 +4,12 @@
 
     Basado en la idea de UltimateMouseCursor (Retail), reescrito para la API de 5.4.8.
 
+    Créditos (ver CREDITS.txt):
+      - Autor: warrinton (Discord: @warrinton).
+      - Inspirado en "Ultimate Mouse Cursor" de Ultimate00 (CurseForge, Retail). Proyecto
+        independiente: no es oficial ni está afiliado con ese autor.
+      - World of Warcraft es una marca de Blizzard Entertainment. Addon no oficial.
+
     Contenido:
       1. Namespace y valores por defecto
       2. Utilidades (print, copia profunda, on/off)
@@ -18,7 +24,7 @@ local ADDON_NAME, ns = ...
 local L = ns.L
 
 ns.name    = ADDON_NAME
-ns.version = "1.0.0.4"
+ns.version = "1.0.0.5"
 ns.AUTHOR  = "warrinton"
 ns.DISCORD = "@warrinton"
 
@@ -200,7 +206,7 @@ ns.commands = commands
 
 local function PrintHelp()
     ns:Print(L["HELP_HEADER"])
-    for _, k in ipairs({ "HELP_CONFIG", "HELP_TOGGLE", "HELP_MINIMAP", "HELP_PING", "HELP_STATUS", "HELP_RESET", "HELP_DEBUG" }) do
+    for _, k in ipairs({ "HELP_CONFIG", "HELP_TOGGLE", "HELP_MINIMAP", "HELP_PING", "HELP_STATUS", "HELP_RESET", "HELP_DEBUG", "HELP_CREDITS" }) do
         ns:Print("  " .. L[k])
     end
 end

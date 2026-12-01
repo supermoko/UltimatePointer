@@ -1,0 +1,20 @@
+UltimatePointer - Créditos
+==========================
+
+Autor
+  warrinton  (Discord: @warrinton)
+
+Inspiración
+  "Ultimate Mouse Cursor" de Ultimate00
+  https://www.curseforge.com/wow/addons/ultimate-mouse-cursor
+  UltimatePointer toma la idea de ese addon para Retail (anillos de GCD y lanzamiento
+  alrededor del cursor) y la reescribe desde cero para la API de WoW 5.4.8.
+  Es un proyecto independiente: no es oficial ni está afiliado con Ultimate00.
+
+Interfaz de configuración
+  Basada en RuEnTranslator, del mismo autor (warrinton).
+
+World of Warcraft
+  World of Warcraft y Blizzard Entertainment son marcas registradas de Blizzard
+  Entertainment, Inc. Este addon no está creado, respaldado ni patrocinado por Blizzard.
+  Usa solo la API pública de addons del juego.

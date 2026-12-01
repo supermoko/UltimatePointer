@@ -1433,6 +1433,12 @@ local function BuildLauncher()
     desc:SetPoint("TOPLEFT", launcher, "TOPLEFT", 16, -44)
     desc:SetText(L["UI_LAUNCHER_DESC"])
 
+    -- v1.0.0.5: créditos
+    local credits = launcher:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
+    credits:SetPoint("TOPLEFT", launcher, "TOPLEFT", 16, -116)
+    credits:SetWidth(560); credits:SetJustifyH("LEFT")
+    credits:SetText(L["UI_CREDITS"]:format(ns.AUTHOR, ns.DISCORD))
+
     local btn = CreateFrame("Button", "UltimatePointerOptOpen", launcher, "UIPanelButtonTemplate")
     btn:SetPoint("TOPLEFT", launcher, "TOPLEFT", 16, -76)
     btn:SetWidth(240); btn:SetHeight(26)

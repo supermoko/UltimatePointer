@@ -30,6 +30,7 @@ L["HELP_PING"]      = "/up ping [in|out|area] | cross - prueba el ping o la mira
 L["HELP_STATUS"]    = "/up status - muestra la configuración actual"
 L["HELP_RESET"]     = "/up reset - restablece la configuración"
 L["HELP_DEBUG"]     = "/up debug <on|off> - muestra errores internos en el chat"
+L["HELP_CREDITS"]   = "Autor: warrinton (@warrinton). Inspirado en Ultimate Mouse Cursor de Ultimate00."
 
 -- Estado
 L["STATUS_HEADER"]  = "Estado actual:"
@@ -58,6 +59,9 @@ L["UI_CYCLE_TIP"]   = "Clic izquierdo: siguiente opción. Clic derecho: anterior
 L["UI_FOOTER"]      = "Cambios al instante. Clase:"
 L["UI_AUTHOR"]      = "Autor"
 L["UI_DISCORD"]     = "Discord"
+L["UI_CREDITS"]     = "|cffffd100Créditos|r\nAutor: %s (Discord: %s)\n" ..
+    "Inspirado en \"Ultimate Mouse Cursor\" de Ultimate00 (CurseForge, Retail). Proyecto independiente, no oficial ni afiliado.\n" ..
+    "World of Warcraft es una marca de Blizzard Entertainment. Este addon no está respaldado por Blizzard."
 
 -- Pestaña General
 L["OPT_SCALE"]       = "Tamaño general"

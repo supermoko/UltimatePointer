@@ -1,0 +1,13 @@
+## Interface: 50400
+## Title: UltimatePointer
+## Notes: Custom reticle and rings around the mouse cursor (GCD, cast, health, power) for WoW 5.4.8.
+## Notes-esES: Retícula y anillos alrededor del cursor (GCD, lanzamiento, salud, poder) para WoW 5.4.8.
+## Author: warrinton
+## Version: 1.0.0.4
+## SavedVariables: UltimatePointerDB
+
+Locales\esES.lua
+Core.lua
+Pointer.lua
+Profiles.lua
+Options.lua

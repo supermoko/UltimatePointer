@@ -15,9 +15,12 @@ Muestra el GCD, el lanzamiento, la salud y el poder alrededor del ratón, con es
 
 *Captura en WoW 5.4.8: anillo principal y retícula de punto alrededor del cursor.*
 
+## Descargas
+- **UltimatePointer 1.0.0.5:** [descargar zip](https://github.com/supermoko/UltimatePointer/archive/refs/heads/main.zip) · [cómo instalarlo](#instalación)
+
 ## Instalación
-1. Descarga el zip de la versión que quieras.
-2. Copia la carpeta `UltimatePointer` en `World of Warcraft/Interface/AddOns/`.
+1. Descarga el addon: **[UltimatePointer (zip)](https://github.com/supermoko/UltimatePointer/archive/refs/heads/main.zip)**.
+2. Descomprime el zip. Dentro de la carpeta `UltimatePointer-main` está la carpeta `UltimatePointer`: cópiala en `World of Warcraft/Interface/AddOns/`.
 3. Entra al juego y escribe `/up` para abrir la ventana de configuración.
 
 ## Funciones
